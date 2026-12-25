@@ -1,0 +1,8 @@
+Percorso e stato
+"argine/test/a, corrente Hot, modificato 31 giorni fa"
+"argine/test/b, corrente Cool, modificato 121 giorni fa, senza versioni o snapshot"
+"argine/test/c, corrente Cool, modificato 121 giorni fa, con versione e snapshot creati 20 giorni fa"
+"argine/Test/d, corrente Hot, modificato 121 giorni fa"
+"argine/prod/e, corrente Hot, modificato 121 giorni fa"
+"argine/test/f, corrente Hot, modificato esattamente 30 giorni fa"
+"argine/test/g, corrente Hot, modificato 121 giorni fa, senza versioni o snapshot"

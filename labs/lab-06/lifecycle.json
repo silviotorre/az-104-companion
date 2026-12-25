@@ -1,0 +1,39 @@
+{
+  "rules": [
+    {
+      "enabled": true,
+      "name": "archiviaCollaudo",
+      "type": "Lifecycle",
+      "definition": {
+        "filters": {
+          "blobTypes": [
+            "blockBlob"
+          ],
+          "prefixMatch": [
+            "argine/test/"
+          ]
+        },
+        "actions": {
+          "baseBlob": {
+            "tierToCool": {
+              "daysAfterModificationGreaterThan": 30
+            },
+            "delete": {
+              "daysAfterModificationGreaterThan": 120
+            }
+          },
+          "version": {
+            "delete": {
+              "daysAfterCreationGreaterThan": 120
+            }
+          },
+          "snapshot": {
+            "delete": {
+              "daysAfterCreationGreaterThan": 120
+            }
+          }
+        }
+      }
+    }
+  ]
+}

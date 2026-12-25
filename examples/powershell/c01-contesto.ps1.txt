@@ -1,0 +1,5 @@
+Get-AzContext |
+    Select-Object @{Name = 'Account'; Expression = { $_.Account.Id }},
+                  @{Name = 'TenantId'; Expression = { $_.Tenant.Id }},
+                  @{Name = 'SubscriptionId'; Expression = { $_.Subscription.Id }},
+                  @{Name = 'Environment'; Expression = { $_.Environment.Name }}

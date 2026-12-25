@@ -1,0 +1,10 @@
+$registryName = 'argineacr'
+$loginServer = az acr show --name $registryName --query loginServer --output tsv
+if ($LASTEXITCODE -ne 0 -or -not $loginServer) { throw 'Login server non disponibile' }
+az acr login --name $registryName
+if ($LASTEXITCODE -ne 0) { throw 'Autenticazione ACR fallita' }
+$releaseImage = "$loginServer/argine/converter:v2"
+docker tag argine-converter:v2 $releaseImage
+if ($LASTEXITCODE -ne 0) { throw 'Tag locale fallito' }
+docker push $releaseImage
+if ($LASTEXITCODE -ne 0) { throw 'Push fallito' }

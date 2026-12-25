@@ -1,0 +1,3 @@
+azcopy login --tenant-id 'ID-TENANT'
+azcopy copy './argine-prova.bin' 'https://ACCOUNT.blob.core.windows.net/ingress/argine-prova.bin' --overwrite=false
+azcopy jobs show 'ID-DEL-JOB'

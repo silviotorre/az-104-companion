@@ -1,0 +1,5 @@
+Obiettivo,Riscontro sintetico
+CO3.01,Il tag v2 ora punta al digest B. La release approvata usa il digest A.
+CO3.02,Il job termina con codice 2 e restart Never.
+CO3.03,La revisione è pronta ma il 100% del traffico resta sulla precedente.
+CO3.04,Il servizio HTTP con min 0 e max 5 deve rispondere rapidamente anche alla prima richiesta.

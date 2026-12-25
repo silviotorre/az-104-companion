@@ -1,0 +1,8 @@
+Riscontro sintetico,Valore
+DNS visto dalla VM,"Il nome del servizio risolve 10.43.1.20, come atteso"
+Route attiva sulla NIC,10.43.0.0/16 → Virtual network peering
+Route attiva sulla NIC,10.43.1.0/24 → Virtual appliance 10.42.254.4
+Next hop campione,Virtual appliance 10.42.254.4
+Test TCP campione,Timeout verso 10.43.1.20:443
+Verifica dell'appliance,Inoltro IP sulla NIC abilitato. Inoltro nel sistema dell'appliance disabilitato
+Esposizione,La VM non ha IP pubblico. Un frontend Internet separato richiede una risorsa IP pubblica compatibile con lo SKU approvato

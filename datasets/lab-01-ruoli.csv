@@ -1,0 +1,4 @@
+Principal,Ruolo,Scope
+argine-support,Reader,Gruppo rg-argine-app in collaudo
+argine-operations,Contributor,Sottoscrizione di collaudo
+Sara,Reader,VM vm-argine nel gruppo di collaudo

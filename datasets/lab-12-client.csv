@@ -1,0 +1,7 @@
+ClientUtc,ClientRequestId,Fqdn,Address
+2026-12-03 09:58:00,r-pre,argineprod.blob.core.windows.net,10.10.2.4
+2026-12-03 10:03:00,r-fail,argineprod.blob.core.windows.net,192.0.2.10
+2026-12-03 10:12:00,r-post,argineprod.blob.core.windows.net,10.10.2.4
+2026-12-03 10:12:00,r-alt,argineprod.blob.core.windows.net,10.10.2.4
+2026-12-03 10:13:00,r-nolog,argineprod.blob.core.windows.net,10.10.2.4
+2026-12-03 10:14:00,r-retry,argineprod.blob.core.windows.net,10.10.2.4

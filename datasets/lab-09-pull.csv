@@ -1,0 +1,8 @@
+Caso,Dati sintetici
+Pull negato · CO3.01,"Manifest e digest corretti, il runtime riceve un rifiuto"
+Fase del guasto · CO3.02,"Caso A, pull fallito senza avvio. Caso B, immagine scaricata e processo con codice 2"
+Pull privato ACI · CO3.02,Il registro Premium ha un private endpoint. Il gruppo usa una subnet ACI con delega e la user-assigned identity ha già accesso pull. Il disegno colloca anche il private endpoint nella subnet ACI
+Prerequisiti del pull ACI · CO3.02,"Subnet separate, ruolo pull e risoluzione privata corretti, ma Trusted Services disabilitato. Variante indipendente: Trusted Services approvato e abilitato, ma l’endpoint dati regionale non risolve all’IP privato"
+Ingresso · CO3.03,App B nello stesso environment e VM client nella VNet
+Capacità ACI · CO3.04,Il job richiede 1 vCPU e 2 GiB. Tre input indipendenti devono partire insieme
+Scala HTTP ACA · CO3.04,"0,5 vCPU e 1 GiB per replica, obiettivo HTTP 20 per replica, min 1, max 5. Una sola revisione attiva, con metrica della revisione a 80 e poi 140"

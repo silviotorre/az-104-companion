@@ -1,0 +1,8 @@
+Caso,Dati sintetici
+Files,Serve una share SMB per un lettore Entra già autorizzato
+Blob,Un gruppo deve leggere un container privato e non il container vicino
+Livelli,Il dato è raro ma deve essere leggibile in pochi secondi. Argine usa ZRS
+Soft delete Blob,"Soft delete attivo, versioning disattivato: blob eliminato. In un caso separato: intero container eliminato e soft delete container attivo"
+Snapshot Files,"Un file è stato rimosso, ma la share esiste. In un caso distinto manca l’intera share"
+Lifecycle,"Usa la regola e il dataset sotto per valutare transizione, esclusione per prefisso e cancellazione"
+Versioning,"Versioning e soft delete attivi. In un caso è eliminato il blob corrente, in un altro è eliminata una versione precedente"

@@ -1,0 +1,5 @@
+Identità,Stato directory,Appartenenze,Licenza e SSPR
+Elena,"Utente interno, usage location assente","argine-support, argine-sspr-pilot","Suite-A non assegnata, un metodo SSPR registrato"
+Marco,"Ospite B2B, invito in attesa di riscatto",Nessuna,Accesso intenzionale a una sola risorsa dopo il riscatto
+Sara,"Utente interno, usage location impostata",argine-operations,Nessun change di licenza previsto
+Ada,"Nuova operatrice interna, oggetto da creare",Da aggiungere a argine-support,Lettura delle configurazioni del collaudo

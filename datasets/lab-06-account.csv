@@ -1,0 +1,6 @@
+Caso,Dati sintetici
+Account,"Argine deve usare block blob in un account standard, senza requisiti Premium. La regione di prova è approvata"
+Ridondanza,Il requisito è tollerare il guasto di una zona nella regione primaria. Non è richiesta una copia geografica
+Replica,Sorgente e destinazione sono GPv2 compatibili. Entrambi i container esistono. Versioning attivo solo sulla sorgente. Change feed sorgente disattivato
+Chiavi,Il team deve controllare la rotazione della chiave dei blob
+Trasferimento,"Una sola ispezione manuale e un caricamento periodico. Il job campione ha un elemento saltato, zero falliti e zero scritti"

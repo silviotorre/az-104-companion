@@ -1,0 +1,8 @@
+Obiettivo AZ-104,Caso
+CO2.01,Una VM amministrabile dalla rete interna
+CO2.02,SKU senza supporto oppure VM con ADE usato in passato
+CO2.03,"Cambio di gruppo oggi, cambio di regione nel trimestre"
+CO2.04,Taglia assente sul cluster di un availability set
+CO2.05,"Il disco Azure è cresciuto, ma il volume guest è invariato"
+CO2.06,Due VM in zona 1 e una in zona 2. Ciascuna sostiene 60 richieste/s. Il servizio deve reggerne 100 anche con una zona assente
+CO2.07,Picco di carico e applicazione con sessione locale

@@ -1,0 +1,9 @@
+Obiettivo,Dati sintetici
+CO4.01,App e staging condividono worker già saturi
+CO4.02,"CPU alta nei picchi, app senza stato locale"
+CO4.03,"Creazione riuscita, endpoint ancora predefinito"
+CO4.04,"DNS risolto, certificato valido per un altro nome"
+CO4.05,Argine riceve app.example.test come nome sintetico
+CO4.06,"Backup app riuscito, database esterno fuori perimetro"
+CO4.07,Client interno → app e app → database privato
+CO4.08,"Produzione v1, staging v2, connessioni marcate per slot"

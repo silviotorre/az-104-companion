@@ -1,0 +1,7 @@
+Caso,Dati sintetici
+A,"ASG Client e App nella stessa VNet. Sul NSG della subnet, Allow TCP 443 da Client ad App a priorità 100 e Deny TCP 443 da Any ad App a priorità 200. Il client previsto è membro di Client"
+B,All'origine l'uscita è consentita. Sul target il NSG di subnet nega il nuovo flusso TCP a priorità 200. La NIC target lo consentirebbe a priorità 100
+C,"Bastion Standard è in AzureBastionSubnet, con IP pubblico compatibile. VM Linux privata su TCP 22. I prerequisiti RBAC sono soddisfatti. Il portale permette di avviare la connessione tramite Bastion, ma la VM non risponde. Il NSG target nega SSH dalla subnet Bastion"
+D,"Client privati raggiungono la subnet frontend. Requisito TCP 443, backend TCP 443, controllo HTTP /health su 8080. Servizio e controllo rispondono sulle rispettive porte"
+E,"Come D, ma l'NSG backend nega esplicitamente TCP 8080 dalla sorgente del probe prima della regola predefinita. Il firewall guest consente il probe"
+F,Il probe HTTP su 8080 restituisce 200 su tutte le istanze. Il client privato non apre una nuova connessione TCP 443 al frontend

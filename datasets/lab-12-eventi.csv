@@ -1,0 +1,6 @@
+UTC,Riscontro sintetico
+09:58,"Lettura blob riuscita con la managed identity dell’app. Il nome Storage risolve a 10.10.2.4, IP del private endpoint"
+10:00,Activity Log registra la rimozione del collegamento DNS privato alla VNet del resolver usato dall’app
+10:03,Lo stesso resolver restituisce un indirizzo pubblico. L’accesso pubblico dello storage è disabilitato. Le letture restituiscono 403
+10:05,L’alert è Fired. La finestra APR 10:00–10:30 UTC sopprime le azioni per questo scope
+10:08,"Il ruolo Storage Blob Data Reader dell’identità sul container, il private endpoint approvato e il record privato 10.10.2.4 risultano invariati"

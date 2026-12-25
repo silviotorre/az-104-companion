@@ -1,0 +1,13 @@
+$inputDeploy = @{
+    ResourceGroupName = $gruppoApprovato
+    TemplateFile      = './argine.arm.json'
+    location          = $regioneApprovata
+    subnetPrefix      = '10.42.2.0/24'
+    Mode              = 'Incremental'
+}
+
+Test-AzResourceGroupDeployment @inputDeploy
+New-AzResourceGroupDeployment @inputDeploy -Name $nomeDeploymentApprovato -WhatIf
+
+# Esempio del comando di scrittura dopo l'approvazione.
+# New-AzResourceGroupDeployment @inputDeploy -Name $nomeDeploymentApprovato

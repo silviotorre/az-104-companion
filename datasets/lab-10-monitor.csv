@@ -1,0 +1,7 @@
+Obiettivo,Dati sintetici
+MO1.01,"Media CPU 45%, picco di una singola VM 95%."
+MO1.02,"Activity Log presente, eventi del guest assenti."
+MO1.03,Tre eventi e due codici di errore.
+MO1.04,Soglia violata durante manutenzione con soppressione attiva.
+MO1.05,L’app segnala latenza e i dati VM sono incompleti.
+MO1.06,"La porta 443 risponde ora, ma presenta guasti periodici."

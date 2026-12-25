@@ -1,0 +1,9 @@
+datatable(TimeGenerated:datetime, Instance:string, Status:int)
+[
+    datetime(2026-12-03 08:10:11), "argine-01", 503,
+    datetime(2026-12-03 08:10:37), "argine-01", 504,
+    datetime(2026-12-03 08:10:55), "argine-02", 200
+]
+| where Status between (500 .. 599)
+| summarize Failures=count() by Instance, WindowStart=bin(TimeGenerated, 1m)
+| order by WindowStart asc

@@ -1,0 +1,5 @@
+Caso,Dati sintetici
+MO2.02,Backup vault GRS e disco operativo in West Europe
+MO2.03,"Obiettivo 4 ore e retention nel vault 30 giorni. Enhanced con partenza 00:00 UTC, intervallo 4 ore e finestra 24 ore. Snapshot 7 giorni"
+MO2.06,"Incidente 10:00 UTC, punto elaborato 09:48, punto applicativo 09:42. Il processo richiede consistenza applicativa"
+MO2.07,"Vault configurato oggi, job fallito stamattina assente dal report. Seconda VM mai iscritta"

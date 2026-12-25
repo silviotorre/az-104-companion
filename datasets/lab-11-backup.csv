@@ -1,0 +1,8 @@
+Obiettivo,Dati sintetici
+MO2.01,"VM in West Europe, vault in North Europe."
+MO2.02,Serve proteggere un disco dati gestito come risorsa autonoma.
+MO2.03,Un backup giornaliero alle 02 e perdita dati ammessa di 4 ore.
+MO2.04,Job di restore riuscito. Il record campione è assente.
+MO2.05,"Replica in corso, nessun punto utilizzabile."
+MO2.06,"RPO 15 min e RTO 45 min, punto 09:48, incidente 10:00, servizio verificato 10:32 UTC."
+MO2.07,"Due VM attese. Una iscritta con job fallito, l’altra assente dall’inventario protetto."

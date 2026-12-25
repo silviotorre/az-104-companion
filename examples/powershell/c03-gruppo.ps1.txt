@@ -1,0 +1,1 @@
+New-AzResourceGroup -Name $nomeGruppoApprovato -Location $regioneMetadatiApprovata

@@ -1,0 +1,5 @@
+Obiettivo,Dati sintetici
+MO1.02,"Export Activity Log dalla subscription, categoria StorageRead sul servizio Blob in modalità resource-specific e Syslog guest tramite AMA e DCR"
+MO1.04,"CPU media 89% per cinque minuti alle 08:10 UTC fuori manutenzione, poi sotto soglia abbastanza a lungo da soddisfare la risoluzione. Seconda violazione alle 09:10 dentro manutenzione"
+MO1.05,"Alle 08:10 UTC VM con 190 MiB liberi, Storage con 90 ms SuccessE2ELatency e 12 ms SuccessServerLatency, disponibilità 99%, rete con health degradato sul gateway"
+MO1.06,"VM argine-01 verso app: TCP 443 riuscito, GET /ready restituisce 503. Test TCP ogni 60 s con soglie 10% falliti e 100 ms RTT. Tre finestre: 0%/30 ms, 20%/160 ms, 0%/40 ms"

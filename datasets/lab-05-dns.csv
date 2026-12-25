@@ -1,0 +1,5 @@
+Caso,Dati sintetici
+S,"Il nome ordinario di Blob risolve un IP pubblico. La subnet client ha il service endpoint Storage. L'accesso pubblico è abilitato da reti selezionate, con azione predefinita Deny. Il firewall dello storage account consente un'altra subnet. Nella variante, Public network access è Disabled e il requisito impone accesso solo privato"
+P,Private endpoint Blob approvato a 10.42.2.5. Il client usa un resolver personalizzato e ottiene ancora un IP pubblico per argine.blob.core.windows.net. La zona privatelink.blob.core.windows.net contiene il record A argine con IP 10.42.2.5
+D,"app.example.com è un sottodominio didattico. La zona Azure pubblica risponde interrogando i propri name server, mentre il resolver pubblico segue ancora i server della delega precedente"
+N,Nel caso P il resolver inoltra correttamente verso la VNet collegata. Il record A manca e il client riceve NXDOMAIN. Il link usa la policy predefinita e l’accesso previsto è esclusivamente privato

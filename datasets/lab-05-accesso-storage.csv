@@ -1,0 +1,6 @@
+Caso,Dati sintetici
+Firewall,"Service endpoint presente, accesso pubblico Disabled e vincolo private-only"
+SAS,Un lettore deve scaricare un singolo blob per 15 minuti
+Policy,Una service SAS punta a una policy del container. Un altro token è una user delegation SAS
+Rotazione,App e SAS dipendono da key1. Key2 è valida
+Files,Autenticazione SMB e ruolo dati sulla share riusciti. ACL della cartella esclude il lettore

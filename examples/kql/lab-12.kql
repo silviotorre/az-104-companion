@@ -1,0 +1,23 @@
+let Client = datatable(ClientUtc:datetime, ClientRequestId:string, Fqdn:string, Address:string)
+[
+    datetime(2026-12-03 09:58:00), "r-pre", "argineprod.blob.core.windows.net", "10.10.2.4",
+    datetime(2026-12-03 10:03:00), "r-fail", "argineprod.blob.core.windows.net", "192.0.2.10",
+    datetime(2026-12-03 10:12:00), "r-post", "argineprod.blob.core.windows.net", "10.10.2.4",
+    datetime(2026-12-03 10:12:00), "r-alt", "argineprod.blob.core.windows.net", "10.10.2.4",
+    datetime(2026-12-03 10:13:00), "r-nolog", "argineprod.blob.core.windows.net", "10.10.2.4",
+    datetime(2026-12-03 10:14:00), "r-retry", "argineprod.blob.core.windows.net", "10.10.2.4"
+];
+let Blob = datatable(TimeGenerated:datetime, ClientRequestId:string, OperationName:string, StatusCode:string, StatusText:string, RequesterObjectId:string, Etag:string)
+[
+    datetime(2026-12-03 09:58:00), "r-pre", "GetBlob", "200", "OK", "11111111-1111-4111-8111-111111111111", "argine-v1",
+    datetime(2026-12-03 10:03:00), "r-fail", "GetBlob", "403", "AuthorizationFailure", "11111111-1111-4111-8111-111111111111", "",
+    datetime(2026-12-03 10:12:00), "r-post", "GetBlob", "200", "OK", "11111111-1111-4111-8111-111111111111", "argine-v1",
+    datetime(2026-12-03 10:12:00), "r-alt", "GetBlob", "403", "AuthorizationPermissionMismatch", "11111111-1111-4111-8111-111111111111", "",
+    datetime(2026-12-03 10:14:00), "r-retry", "GetBlob", "503", "ServerBusy", "11111111-1111-4111-8111-111111111111", "",
+    datetime(2026-12-03 10:14:02), "r-retry", "GetBlob", "200", "OK", "11111111-1111-4111-8111-111111111111", "argine-v1"
+];
+Client
+| join kind=leftouter (Blob | where OperationName == "GetBlob") on ClientRequestId
+| extend HasStorageMatch = isnotnull(TimeGenerated)
+| project ClientUtc, ClientRequestId, Fqdn, Address, HasStorageMatch, TimeGenerated, StatusCode, StatusText, RequesterObjectId, Etag
+| order by ClientUtc asc, ClientRequestId asc, TimeGenerated asc
