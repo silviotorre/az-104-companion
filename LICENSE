@@ -1,3 +1,26 @@
 Copyright © 2026 Silvio Torre
 
+Codice distribuito con licenza MIT dalla versione 0.1.1
+
+Per i 14 file elencati si applica la licenza MIT riportata in LICENSE-CODE, che prevale sulle condizioni generali del companion. Le condizioni generali si applicano a tutti gli altri file.
+
+- examples/azcopy/c07-trasferimento.txt
+- examples/azure-cli/c10-registry.ps1.txt
+- examples/kql/lab-10.kql
+- examples/kql/lab-12.kql
+- examples/powershell/c01-contesto.ps1.txt
+- examples/powershell/c02-ruolo.ps1.txt
+- examples/powershell/c03-gruppo.ps1.txt
+- examples/powershell/c04-anteprima.ps1.txt
+- labs/lab-03/argine.arm.json
+- labs/lab-03/argine.bicep
+- labs/lab-03/conversione.txt
+- labs/lab-06/lifecycle.json
+- tools/analisi.py
+- tools/verifica.py
+
+La licenza MIT comprende i dati sintetici incorporati nelle due query KQL. I file CSV autonomi rientrano nelle condizioni generali.
+
+Condizioni generali
+
 I materiali sono disponibili per il download, lo studio individuale e la modifica delle copie locali degli esercizi. Per altri utilizzi rivolgersi all’autore. I diritti sul testo del volume restano riservati.

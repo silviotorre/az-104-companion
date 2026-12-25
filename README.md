@@ -6,7 +6,7 @@ Un’applicazione riceve un errore 403 dopo una modifica DNS. Hai a disposizione
 
 ## Come iniziare
 
-1. [Scarica lo ZIP della versione preliminare 0.1.0](https://github.com/silviotorre/az-104-companion/archive/refs/tags/v0.1.0.zip) ed estrailo. Per seguire gli aggiornamenti consulta le [release](https://github.com/silviotorre/az-104-companion/releases).
+1. [Scarica lo ZIP della versione preliminare 0.1.1](https://github.com/silviotorre/az-104-companion/archive/refs/tags/v0.1.1.zip) ed estrailo. Per seguire gli aggiornamenti consulta le [release](https://github.com/silviotorre/az-104-companion/releases).
 2. Apri la scheda del laboratorio e i relativi dati. Tutti i file sono leggibili come testo. I CSV sono in UTF-8 con separatore virgola.
 3. Lavora offline con il libro e una copia della [scheda di lavoro](docs/scheda.md). Le soluzioni commentate sono nel volume.
 
@@ -33,6 +33,8 @@ Gli esercizi usano il caso simulato Argine. **Non servono una sottoscrizione Azu
 
 - [Esempi dei capitoli](examples/README.md) · PowerShell, Azure CLI, AzCopy e KQL.
 - [Errata corrige](ERRATA.md) · [Segnala un problema](https://github.com/silviotorre/az-104-companion/issues/new/choose) · [Cronologia](CHANGELOG.md).
-- [Condizioni di utilizzo](LICENSE). Opera indipendente da Microsoft.
+- [Licenza MIT del codice](LICENSE-CODE) · [Elenco dei 14 file coperti e condizioni per gli altri materiali](LICENSE).
+
+La MIT comprende gli strumenti Python, i comandi di esempio, i template ARM e Bicep, la configurazione del ciclo di vita e le query KQL con i dati incorporati. Per le schede, i CSV autonomi e il diagramma valgono le condizioni generali. Opera indipendente da Microsoft.
 
 La serie 0.x accompagna le prove editoriali. Per la prima edizione cartacea è previsto il tag `v1.0.0`. La versione corrente di `main` può includere modifiche successive.
